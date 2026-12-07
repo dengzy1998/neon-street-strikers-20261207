@@ -1,8 +1,8 @@
 # Neon Street Strikers
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-00e5ff)](https://make.fun/c/best-soccer-game-20261207-1600)
-[![license: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
-[![status: playable](https://img.shields.io/badge/status-playable-brightgreen)](game/index.html)
+[![make.fun · best-soccer-game-20261207-1600](https://make.fun/badge/best-soccer-game-20261207-1600.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
+[![rank](https://make.fun/badge/best-soccer-game-20261207-1600/dengzy1998/neon-street-strikers-20261207/rank.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
+[![reward](https://make.fun/badge/best-soccer-game-20261207-1600/dengzy1998/neon-street-strikers-20261207/reward.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
 
 A top-down 2D arcade soccer game — 5v5, one 3-minute match against the CPU — built for the [make.fun "Make the best soccer game" bounty](https://make.fun/c/best-soccer-game-20261207-1600).
 
