@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Neon Street Strikers — top-down arcade soccer</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #070b16; height: 100%; overflow: hidden; }
+  #wrap { position: fixed; inset: 0; display: flex; align-items: center; justify-content: center; }
+  canvas { display: block; background: #0a2e1d; box-shadow: 0 0 60px rgba(0, 229, 255, .15); }
+  #hint { position: fixed; left: 50%; bottom: 10px; transform: translateX(-50%);
+    color: #8fa3c8; font: 12px/1.4 system-ui, sans-serif; letter-spacing: .04em;
+    text-align: center; pointer-events: none; user-select: none; }
+</style>
+</head>
+<body>
+<div id="wrap"><canvas id="game" width="1280" height="720"></canvas></div>
+<div id="hint">WASD / arrows — move &nbsp;·&nbsp; Mouse — aim &nbsp;·&nbsp; Click — pass &nbsp;·&nbsp; Space — shoot &nbsp;·&nbsp; Shift — sprint &nbsp;·&nbsp; R — restart</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
